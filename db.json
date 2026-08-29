@@ -1,0 +1,351 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "price": 49.99,
+      "qty": 15,
+      "image": "https://example.com/images/headphones.jpg",
+      "description": "Comfortable wireless headphones with clear sound and long battery life."
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "price": 79.99,
+      "qty": 10,
+      "image": "https://example.com/images/smart-watch.jpg",
+      "description": "Smart watch with fitness tracking, notifications, and heart rate monitoring."
+    },
+    {
+      "id": 3,
+      "name": "Gaming Mouse",
+      "price": 29.99,
+      "qty": 20,
+      "image": "https://example.com/images/gaming-mouse.jpg",
+      "description": "Ergonomic gaming mouse with adjustable DPI and programmable buttons."
+    },
+    {
+      "id": 4,
+      "name": "Mechanical Keyboard",
+      "price": 59.99,
+      "qty": 12,
+      "image": "https://example.com/images/keyboard.jpg",
+      "description": "Mechanical keyboard with responsive switches and LED backlighting."
+    },
+    {
+      "id": 5,
+      "name": "Bluetooth Speaker",
+      "price": 39.99,
+      "qty": 18,
+      "image": "https://example.com/images/speaker.jpg",
+      "description": "Portable Bluetooth speaker with powerful sound and compact design."
+    },
+    {
+      "id": 6,
+      "name": "Laptop Stand",
+      "price": 24.99,
+      "qty": 25,
+      "image": "https://example.com/images/laptop-stand.jpg",
+      "description": "Adjustable laptop stand designed for better posture and airflow."
+    },
+    {
+      "id": 7,
+      "name": "USB-C Hub",
+      "price": 34.99,
+      "qty": 14,
+      "image": "https://example.com/images/usb-hub.jpg",
+      "description": "Multi-port USB-C hub with USB, HDMI, and memory card connections."
+    },
+    {
+      "id": 8,
+      "name": "Webcam",
+      "price": 44.99,
+      "qty": 9,
+      "image": "https://example.com/images/webcam.jpg",
+      "description": "Full HD webcam suitable for online meetings, classes, and streaming."
+    },
+    {
+      "id": 9,
+      "name": "Power Bank",
+      "price": 27.99,
+      "qty": 30,
+      "image": "https://example.com/images/power-bank.jpg",
+      "description": "High-capacity portable power bank for charging phones and other devices."
+    },
+    {
+      "id": 10,
+      "name": "Wireless Charger",
+      "price": 19.99,
+      "qty": 22,
+      "image": "https://example.com/images/wireless-charger.jpg",
+      "description": "Fast wireless charging pad compatible with supported smartphones."
+    },
+    {
+      "id": 11,
+      "name": "Portable SSD",
+      "price": 89.99,
+      "qty": 8,
+      "image": "https://example.com/images/portable-ssd.jpg",
+      "description": "Fast portable SSD for storing files, photos, videos, and projects."
+    },
+    {
+      "id": 12,
+      "name": "USB Flash Drive",
+      "price": 14.99,
+      "qty": 40,
+      "image": "https://example.com/images/flash-drive.jpg",
+      "description": "Compact USB flash drive for convenient file storage and transfer."
+    },
+    {
+      "id": 13,
+      "name": "Laptop Backpack",
+      "price": 42.99,
+      "qty": 16,
+      "image": "https://example.com/images/backpack.jpg",
+      "description": "Durable backpack with padded laptop compartment and multiple pockets."
+    },
+    {
+      "id": 14,
+      "name": "Desk Lamp",
+      "price": 31.99,
+      "qty": 13,
+      "image": "https://example.com/images/desk-lamp.jpg",
+      "description": "LED desk lamp with adjustable brightness for studying and working."
+    },
+    {
+      "id": 15,
+      "name": "Phone Stand",
+      "price": 12.99,
+      "qty": 35,
+      "image": "https://example.com/images/phone-stand.jpg",
+      "description": "Adjustable phone stand suitable for desks, video calls, and watching videos."
+    },
+    {
+      "id": 16,
+      "name": "Gaming Headset",
+      "price": 54.99,
+      "qty": 11,
+      "image": "https://example.com/images/gaming-headset.jpg",
+      "description": "Gaming headset with surround sound and a noise-reducing microphone."
+    },
+    {
+      "id": 17,
+      "name": "Computer Monitor",
+      "price": 169.99,
+      "qty": 7,
+      "image": "https://example.com/images/monitor.jpg",
+      "description": "24-inch Full HD monitor suitable for studying, coding, and entertainment."
+    },
+    {
+      "id": 18,
+      "name": "Wireless Keyboard",
+      "price": 36.99,
+      "qty": 17,
+      "image": "https://example.com/images/wireless-keyboard.jpg",
+      "description": "Slim wireless keyboard with quiet keys and comfortable typing."
+    },
+    {
+      "id": 19,
+      "name": "Tablet",
+      "price": 219.99,
+      "qty": 6,
+      "image": "https://example.com/images/tablet.jpg",
+      "description": "Lightweight tablet for studying, browsing, watching videos, and reading."
+    },
+    {
+      "id": 20,
+      "name": "Smartphone",
+      "price": 399.99,
+      "qty": 5,
+      "image": "https://example.com/images/smartphone.jpg",
+      "description": "Modern smartphone with a high-resolution display, powerful camera, and fast performance."
+    }
+  ],
+  
+  "users": [
+    {
+      "id": 1,
+      "name": "Sok Dara",
+      "email": "sokdara@gmail.com",
+      "age": 21,
+      "gender": "Male",
+      "phone": "012345678",
+      "address": "Phnom Penh"
+    },
+    {
+      "id": 2,
+      "name": "Srey Neang",
+      "email": "sreyneang@gmail.com",
+      "age": 20,
+      "gender": "Female",
+      "phone": "093456789",
+      "address": "Siem Reap"
+    },
+    {
+      "id": 3,
+      "name": "Vannak Chea",
+      "email": "vannakchea@gmail.com",
+      "age": 23,
+      "gender": "Male",
+      "phone": "0961234567",
+      "address": "Battambang"
+    },
+    {
+      "id": 4,
+      "name": "Sophea Lim",
+      "email": "sophealim@gmail.com",
+      "age": 22,
+      "gender": "Female",
+      "phone": "0882345678",
+      "address": "Kampong Cham"
+    },
+    {
+      "id": 5,
+      "name": "Rithy Heng",
+      "email": "rithyheng@gmail.com",
+      "age": 25,
+      "gender": "Male",
+      "phone": "0973456789",
+      "address": "Kandal"
+    },
+    {
+      "id": 6,
+      "name": "Pisey Chan",
+      "email": "piseychan@gmail.com",
+      "age": 19,
+      "gender": "Female",
+      "phone": "010456789",
+      "address": "Takeo"
+    },
+    {
+      "id": 7,
+      "name": "Makara Kim",
+      "email": "makarakim@gmail.com",
+      "age": 24,
+      "gender": "Male",
+      "phone": "015567890",
+      "address": "Kampot"
+    },
+    {
+      "id": 8,
+      "name": "Sreypov Ly",
+      "email": "sreypovly@gmail.com",
+      "age": 21,
+      "gender": "Female",
+      "phone": "092678901",
+      "address": "Prey Veng"
+    },
+    {
+      "id": 9,
+      "name": "Borey Sok",
+      "email": "boreysok@gmail.com",
+      "age": 26,
+      "gender": "Male",
+      "phone": "098789012",
+      "address": "Pursat"
+    },
+    {
+      "id": 10,
+      "name": "Sotheary Mean",
+      "email": "sothearymean@gmail.com",
+      "age": 22,
+      "gender": "Female",
+      "phone": "070890123",
+      "address": "Phnom Penh"
+    },
+    {
+      "id": 11,
+      "name": "Chenda Ouk",
+      "email": "chendaouk@gmail.com",
+      "age": 28,
+      "gender": "Male",
+      "phone": "0769012345",
+      "address": "Siem Reap"
+    },
+    {
+      "id": 12,
+      "name": "Sokunthea Pech",
+      "email": "sokuntheap@gmail.com",
+      "age": 23,
+      "gender": "Female",
+      "phone": "081012345",
+      "address": "Battambang"
+    },
+    {
+      "id": 13,
+      "name": "Dalin Ros",
+      "email": "dalinros@gmail.com",
+      "age": 20,
+      "gender": "Female",
+      "phone": "085123456",
+      "address": "Kampong Thom"
+    },
+    {
+      "id": 14,
+      "name": "Chantha Keo",
+      "email": "chanthakeo@gmail.com",
+      "age": 27,
+      "gender": "Male",
+      "phone": "089234567",
+      "address": "Svay Rieng"
+    },
+    {
+      "id": 15,
+      "name": "Sovann Touch",
+      "email": "sovanntouch@gmail.com",
+      "age": 24,
+      "gender": "Male",
+      "phone": "090345678",
+      "address": "Koh Kong"
+    },
+    {
+      "id": 16,
+      "name": "Sreymom Noun",
+      "email": "sreymomnoun@gmail.com",
+      "age": 21,
+      "gender": "Female",
+      "phone": "099456789",
+      "address": "Kampong Speu"
+    },
+    {
+      "id": 17,
+      "name": "Visal Chhun",
+      "email": "visalchhun@gmail.com",
+      "age": 29,
+      "gender": "Male",
+      "phone": "071567890",
+      "address": "Phnom Penh"
+    },
+    {
+      "id": 18,
+      "name": "Nary Sem",
+      "email": "narysem@gmail.com",
+      "age": 25,
+      "gender": "Female",
+      "phone": "077678901",
+      "address": "Kratie"
+    },
+    {
+      "id": 19,
+      "name": "Samnang Phan",
+      "email": "samnangphan@gmail.com",
+      "age": 22,
+      "gender": "Male",
+      "phone": "078789012",
+      "address": "Banteay Meanchey"
+    },
+    {
+      "id": 20,
+      "name": "Sreyleak Eang",
+      "email": "sreyleakeang@gmail.com",
+      "age": 20,
+      "gender": "Female",
+      "phone": "095890123",
+      "address": "Phnom Penh"
+    }
+  ]
+}
+  
+
+
+
